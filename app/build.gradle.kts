@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.unitconverterapp"
+    namespace = "io.convertx.app"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.unitconverterapp"
+        applicationId = "io.convertx.app"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

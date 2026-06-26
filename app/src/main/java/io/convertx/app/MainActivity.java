@@ -1,4 +1,4 @@
-package com.example.unitconverterapp;
+package io.convertx.app;
 
 import android.content.Intent;
 import android.os.Bundle;

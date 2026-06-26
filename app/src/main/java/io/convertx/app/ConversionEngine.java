@@ -1,4 +1,4 @@
-package com.example.unitconverterapp;
+package io.convertx.app;
 
 import java.util.HashMap;
 import java.util.Map;
