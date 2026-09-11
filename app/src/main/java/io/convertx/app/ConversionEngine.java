@@ -19,7 +19,7 @@ public class ConversionEngine {
         LENGTH.put("Kilometer (km)", 1000.0);
         LENGTH.put("Centimeter (cm)", 0.01);
         LENGTH.put("Millimeter (mm)", 0.001);
-        LENGTH.put("Mile (mi)", 1609.344);
+        LENGTH.put("Mili (mi)", 1609.344);
         LENGTH.put("Yard (yd)", 0.9144);
         LENGTH.put("Foot (ft)", 0.3048);
         LENGTH.put("Inch (in)", 0.0254);
